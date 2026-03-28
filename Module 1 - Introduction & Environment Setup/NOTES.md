@@ -1,0 +1,5 @@
+- @RestController: 
+- @GetMapping: 
+- Spring Boot 
+- @SpringBootApplication: 
+-  application.properties
